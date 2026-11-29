@@ -1,5 +1,5 @@
 <h2 align="center">★ Welcome to my page ★</h2>
-<p align="center">Hi babes, I'm Laine! I'm a digital artist who's very passionate about horror and psychological themes within storytelling.
+<p align="center">Hi babes, I'm Laine! I'm a digital artist (29) who's very passionate about horror and psychological themes within storytelling.
 I'm currently working on developing some of my OCs and writing a draft for my first game project.</p>
 <h3 align="center">★ Social Links ★</h3>
 <p align="center">
